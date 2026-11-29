@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="qt_pokerface.png" width="1416" height="1415">
+	<SubTexture name="qt poker face0000" x="526" y="526" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0001" x="526" y="526" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0002" x="526" y="526" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0003" x="526" y="526" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0004" x="526" y="894" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0005" x="526" y="894" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0006" x="526" y="894" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0007" x="746" y="3" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0008" x="746" y="3" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0009" x="746" y="3" width="518" height="360" rotated="true" frameX="-2" frameY="-0" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0010" x="1052" y="895" width="360" height="517" frameX="-2" frameY="-1" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0011" x="1052" y="895" width="360" height="517" frameX="-2" frameY="-1" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0012" x="1052" y="895" width="360" height="517" frameX="-2" frameY="-1" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0013" x="1052" y="371" width="361" height="516" frameX="-2" frameY="-2" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0014" x="1052" y="371" width="361" height="516" frameX="-2" frameY="-2" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0015" x="3" y="3" width="364" height="516" frameX="-1" frameY="-2" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0016" x="3" y="3" width="364" height="516" frameX="-1" frameY="-2" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0017" x="375" y="3" width="363" height="515" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0018" x="375" y="3" width="363" height="515" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0019" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0020" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0021" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0022" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0023" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0024" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0025" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0026" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0027" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0028" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0029" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0030" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0031" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0032" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0033" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0034" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0035" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0036" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0037" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0038" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+	<SubTexture name="qt poker face0039" x="3" y="527" width="515" height="363" rotated="true" frameX="-1" frameY="-3" frameWidth="365" frameHeight="518"/>
+</TextureAtlas>

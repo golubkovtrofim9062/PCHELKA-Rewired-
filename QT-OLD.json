@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [97, -29],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "qt left"
+		},
+		{
+			"offsets": [119, -119],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "qt down"
+		},
+		{
+			"offsets": [32, 5],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "qt up"
+		},
+		{
+			"offsets": [101, -33],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "qt right"
+		},
+		{
+			"offsets": [46, -27],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "qt idle"
+		},
+		{
+			"offsets": [43, -23],
+			"loop": false,
+			"fps": 24,
+			"anim": "pre-dance",
+			"indices": [],
+			"name": "qt pre dance"
+		},
+		{
+			"offsets": [32, -23],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+			"name": "qt dance"
+		},
+		{
+			"offsets": [32, -23],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight-alt",
+			"indices": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+			"name": "qt dance"
+		},
+		{
+			"offsets": [48, -18],
+			"loop": false,
+			"fps": 24,
+			"anim": "intro",
+			"indices": [],
+			"name": "qt hi"
+		},
+		{
+			"offsets": [171, -109],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "qt hey"
+		},
+		{
+			"offsets": [171, -109],
+			"loop": false,
+			"fps": 24,
+			"anim": "cheer",
+			"indices": [],
+			"name": "qt hey"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/QT-OLD/QT",
+	"position": [60, 230],
+	"healthicon": "qt",
+	"flip_x": false,
+	"healthbar_colors": [255, 140, 181],
+	"camera_position": [60, 60],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

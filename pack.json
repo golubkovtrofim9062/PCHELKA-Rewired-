@@ -1,0 +1,11 @@
+{
+    "name": "Pchelka rewired",
+    "description": "Xto pchelok yvashaet?!",
+    "restart": false,
+    "runsGlobally": true,
+    "color": [
+        30,
+        90,
+        240
+    ]
+}

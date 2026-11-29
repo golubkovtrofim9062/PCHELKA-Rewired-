@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="qt_misses.png" width="1732" height="1704">
+	<SubTexture name="qt note miss down0000" x="519" y="519" width="505" height="424" frameX="-1" frameY="-1" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0001" x="519" y="951" width="495" height="417" frameX="-6" frameY="-8" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0002" x="519" y="951" width="495" height="417" frameX="-6" frameY="-8" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0003" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0004" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0005" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0006" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0007" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0008" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0009" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0010" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0011" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0012" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss down0013" x="966" y="3" width="409" height="506" rotated="true" frameX="-1" frameY="-16" frameWidth="509" frameHeight="427"/>
+	<SubTexture name="qt note miss left0000" x="1383" y="3" width="346" height="492" frameX="-0" frameY="-24" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0001" x="3" y="1376" width="515" height="325" rotated="true" frameX="-26" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0002" x="3" y="1376" width="515" height="325" rotated="true" frameX="-26" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0003" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0004" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0005" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0006" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0007" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0008" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0009" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0010" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0011" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0012" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss left0013" x="1022" y="1076" width="330" height="515" frameX="-20" frameY="-0" frameWidth="353" frameHeight="518"/>
+	<SubTexture name="qt note miss right0000" x="3" y="3" width="493" height="511" frameX="-0" frameY="-0" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0001" x="3" y="522" width="508" height="452" rotated="true" frameX="-10" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0002" x="3" y="522" width="508" height="452" rotated="true" frameX="-10" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0003" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0004" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0005" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0006" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0007" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0008" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0009" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0010" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0011" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0012" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss right0013" x="504" y="3" width="454" height="508" frameX="-12" frameY="-4" frameWidth="493" frameHeight="515"/>
+	<SubTexture name="qt note miss up0000" x="1032" y="517" width="336" height="551" frameX="-0" frameY="-0" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0001" x="1376" y="517" width="331" height="534" frameX="-7" frameY="-19" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0002" x="1376" y="517" width="331" height="534" frameX="-7" frameY="-19" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0003" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0004" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0005" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0006" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0007" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0008" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0009" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0010" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0011" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0012" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+	<SubTexture name="qt note miss up0013" x="1376" y="1059" width="326" height="542" frameX="-10" frameY="-11" frameWidth="341" frameHeight="556"/>
+</TextureAtlas>

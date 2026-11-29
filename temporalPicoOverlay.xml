@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="temporalPicoOverlay.png" width="2686" height="1198">
+	<SubTexture name="overlay-Normal" x="0" y="0" width="2686" height="1198"/>
+	<SubTexture name="overlay-Blue" x="0" y="0" width="2686" height="1198"/>
+	<SubTexture name="overlay-Killer" x="0" y="0" width="2686" height="1198"/>
+</TextureAtlas>

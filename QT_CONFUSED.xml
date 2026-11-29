@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="QT_CONFUSED.png" width="1018" height="1186">
+	<SubTexture name="qtLeftConfused0000" x="3" y="3" width="346" height="492" frameX="-0" frameY="-23" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0001" x="3" y="3" width="346" height="492" frameX="-0" frameY="-23" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0002" x="357" y="3" width="325" height="516" frameX="-22" frameY="-0" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0003" x="357" y="3" width="325" height="516" frameX="-22" frameY="-0" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0004" x="3" y="527" width="511" height="325" rotated="true" frameX="-22" frameY="-5" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0005" x="3" y="527" width="511" height="325" rotated="true" frameX="-22" frameY="-5" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0006" x="3" y="527" width="511" height="325" rotated="true" frameX="-22" frameY="-5" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0007" x="690" y="3" width="325" height="511" frameX="-22" frameY="-5" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0008" x="690" y="3" width="325" height="511" frameX="-22" frameY="-5" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0009" x="690" y="522" width="323" height="512" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0010" x="690" y="522" width="323" height="512" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0011" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0012" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0013" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0014" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0015" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0016" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0017" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0018" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0019" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0020" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0021" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0022" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0023" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0024" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0025" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0026" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0027" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0028" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0029" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0030" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0031" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0032" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0033" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0034" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+	<SubTexture name="qtLeftConfused0035" x="3" y="860" width="512" height="323" rotated="true" frameX="-25" frameY="-4" frameWidth="348" frameHeight="516"/>
+</TextureAtlas>

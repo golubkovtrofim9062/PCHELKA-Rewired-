@@ -1,0 +1,151 @@
+{
+	"animations": [
+		{
+			"offsets": [-17, -29],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "qt left"
+		},
+		{
+			"offsets": [116, -119],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "qt down"
+		},
+		{
+			"offsets": [38, 5],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "qt up"
+		},
+		{
+			"offsets": [131, -33],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "qt right"
+		},
+		{
+			"offsets": [46, -27],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "qt idle"
+		},
+		{
+			"offsets": [64, -22],
+			"loop": false,
+			"fps": 24,
+			"anim": "pre-dance",
+			"indices": [],
+			"name": "qt pre dance"
+		},
+		{
+			"offsets": [21, -23],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+			"name": "qt dance"
+		},
+		{
+			"offsets": [21, -23],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight-alt",
+			"indices": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+			"name": "qt dance"
+		},
+		{
+			"offsets": [44, -18],
+			"loop": false,
+			"fps": 24,
+			"anim": "intro",
+			"indices": [],
+			"name": "qt hi"
+		},
+		{
+			"offsets": [71, -109],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "qt hey"
+		},
+		{
+			"offsets": [71, -109],
+			"loop": false,
+			"fps": 24,
+			"anim": "cheer",
+			"indices": [],
+			"name": "qt hey"
+		},
+		{
+			"loop": false,
+			"offsets": [-17, -29],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "qtLeftConfused",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [46, -27],
+			"anim": "disgust",
+			"fps": 24,
+			"name": "qt poker face",
+			"indices": []
+		},
+		{
+			"offsets": [-12, -29],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "qt note miss left"
+		},
+		{
+			"offsets": [122, -122],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "qt note miss down"
+		},
+		{
+			"offsets": [42, 8],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "qt note miss up"
+		},
+		{
+			"offsets": [131, -33],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "qt note miss right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/QT/QT, characters/QT/QT_CONFUSED, characters/QT/QT_DISGUST, characters/QT/qt_misses, characters/QT/QT_intro",
+	"position": [40, 230],
+	"healthicon": "qt",
+	"flip_x": false,
+	"healthbar_colors": [255, 140, 181],
+	"camera_position": [60, 60],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

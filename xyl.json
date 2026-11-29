@@ -1,0 +1,32 @@
+{
+ "songs": [
+  [
+   "XYL",
+   "kapi",
+   [
+    146,
+    113,
+    253
+   ]
+  ]
+ ],
+ "hiddenUntilUnlocked": false,
+ "hideFreeplay": false,
+ "weekBackground": "stage",
+ "difficulties": "Normal",
+ "weekCharacters": [
+  "kapi",
+  "pchelka",
+  "pchelka"
+ ],
+ "storyName": "XYL",
+ "weekName": "XYL",
+ "freeplayColor": [
+  146,
+  113,
+  253
+ ],
+ "hideStoryMode": false,
+ "weekBefore": "tutorial",
+ "startUnlocked": true
+}

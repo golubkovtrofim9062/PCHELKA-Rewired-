@@ -1,0 +1,32 @@
+{
+ "songs": [
+  [
+   "Blissful",
+   "QT",
+   [
+    146,
+    113,
+    253
+   ]
+  ]
+ ],
+ "hiddenUntilUnlocked": false,
+ "hideFreeplay": false,
+ "weekBackground": "stage",
+ "difficulties": "",
+ "weekCharacters": [
+  "QT",
+  "pchelka",
+  "Kapi"
+ ],
+ "storyName": "Blissful",
+ "weekName": "Blissful",
+ "freeplayColor": [
+  146,
+  113,
+  253
+ ],
+ "hideStoryMode": false,
+ "weekBefore": "tutorial",
+ "startUnlocked": true
+}

@@ -1,0 +1,119 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [97, -29],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "qt left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [119, -119],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "qt down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [32, 5],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "qt up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [101, -33],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "qt right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [46, -27],
+			"anim": "idle",
+			"fps": 24,
+			"name": "qt idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [42, -23],
+			"anim": "pre-dance",
+			"fps": 24,
+			"name": "qt pre dance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [32, -23],
+			"anim": "danceLeft-alt",
+			"fps": 24,
+			"name": "qt dance",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+		},
+		{
+			"loop": false,
+			"offsets": [32, -23],
+			"anim": "danceRight-alt",
+			"fps": 24,
+			"name": "qt dance",
+			"indices": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+		},
+		{
+			"loop": false,
+			"offsets": [48, -17],
+			"anim": "intro",
+			"fps": 24,
+			"name": "qt hi",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [171, -109],
+			"anim": "hey",
+			"fps": 24,
+			"name": "qt hey",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [171, -109],
+			"anim": "cheer",
+			"fps": 24,
+			"name": "qt hey",
+			"indices": []
+		},
+		{
+			"offsets": [44, -27],
+			"loop": false,
+			"fps": 24,
+			"anim": "disgust",
+			"indices": [],
+			"name": "qt poker face"
+		},
+		{
+			"loop": false,
+			"offsets": [97, -29],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "qtLeftConfused",
+			"indices": [0, 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 35, 35, 35]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/QT/QT, characters/QT/QT_CONFUSED, characters/QT/QT_DISGUST, characters/QT/QT_intro",
+	"position": [60, 230],
+	"healthicon": "qt",
+	"flip_x": false,
+	"healthbar_colors": [255, 140, 181],
+	"camera_position": [60, 60],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}
